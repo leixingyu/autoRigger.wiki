@@ -6,3 +6,8 @@
 **Segment**
 
 * [Base](https://github.com/sheldonlei/autoRigger-Human/wiki/Base)
+* [Finger](https://github.com/sheldonlei/autoRigger-Human/wiki/Finger)
+
+**Module**
+
+* [Hand](https://github.com/sheldonlei/autoRigger-Human/wiki/Hand)
