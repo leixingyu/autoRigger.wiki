@@ -9,3 +9,9 @@ Parameters:
 Example:
 
 ![handImg](https://github.com/sheldonlei/autoRigger-Human/blob/master/img/hand.png)
+
+Demo:
+
+[integreted Hand](https://youtu.be/o8eNrvyv18E?t=2)
+
+[custom Hand](https://youtu.be/o8eNrvyv18E?t=53)
