@@ -7,7 +7,11 @@
 
 * [Base](https://github.com/sheldonlei/autoRigger-Human/wiki/Base)
 * [Finger](https://github.com/sheldonlei/autoRigger-Human/wiki/Finger)
+* [Limb]()
+* [Foot]()
 
 **Module**
 
 * [Hand](https://github.com/sheldonlei/autoRigger-Human/wiki/Hand)
+* [Arm]()
+* [Leg]()
