@@ -2,14 +2,14 @@ A modulated version of Auto-rigger will be delivered based on my previous versio
  
 ## 16-Week schedule (8/19/19-12/14/19):
  
-* week1    -proposal
-* week2    -document preparation
-* week3    -finger segment
-* week4    -hand template (milestone 1)
-* week5    -limb segment
-* week6    -foot segment
-* week7    -leg+arm template (milestone 2)
-* week8    -spine segment
+* **Complete** week1    -proposal
+* **Complete** week2    -document preparation
+* **Complete** week3    -finger segment
+* **Complete** week4    -hand template (milestone 1)
+* **Complete** week5    -limb segment
+* **Complete** week6    -foot segment
+* **Complete** week7    -leg+arm template (milestone 2)
+* **Complete** week8    -spine segment
 * week9    -head segment
 * week10   -biped template
 * week11   -system integration (milestone 3)
