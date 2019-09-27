@@ -51,4 +51,7 @@ Userful modular rigging system:
 
 https://github.com/nilouco/dpAutoRigSystem/tree/master/dpAutoRigSystem
 
+## UI:
+
+![](https://github.com/sheldonlei/autoRigger-Human/blob/master/img/ui.PNG)
 
