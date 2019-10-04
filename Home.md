@@ -11,9 +11,9 @@ A modulated version of Auto-rigger will be delivered based on my previous versio
 * **Complete** week7    -leg+arm template (milestone 2)
 * **Complete** week8    -spine segment
 * week9    -head segment
-* week10   -biped template
+* **Complete** week10   -biped template
 * week11   -system integration (milestone 3)
-* week12   -UI design
+* **Complete** week12   -UI design
 * week13   -debug and improve
 * week14   -thanksgiving break
 * week15   -animation test
