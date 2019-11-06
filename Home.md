@@ -12,9 +12,9 @@ A modulated version of Auto-rigger will be delivered based on my previous versio
 * **Complete** week8    -spine segment
 * week9    -head segment
 * **Complete** week10   -biped template
-* week11   -system integration (milestone 3)
+* **Complete** week11   -system integration (milestone 3)
 * **Complete** week12   -UI design
-* week13   -debug and improve
+* **Complete** week13   -debug and improve
 * week14   -thanksgiving break
 * week15   -animation test
 * week16   -final presentation and delivery (milestone 4)
