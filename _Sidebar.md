@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/sheldonlei/autoRigger-Human/wiki)
 * [Naming](https://github.com/sheldonlei/autoRigger-Human/wiki/Naming-convention)
+* [Procedure](https://github.com/sheldonlei/autoRigger-Human/wiki/Procedure)
 
 **Segment**
 
