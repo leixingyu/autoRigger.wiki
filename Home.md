@@ -1,23 +1,24 @@
-A modulated version of Auto-rigger will be delivered based on my previous version of the project (AutoRigger 1.4, designed solely for biped character). This new version of autoRigger will allow users to procedurally create working rigs for ideally any types of creature. It has flexible control of input to get custom output rigs.
+a newer version of Auto-rigger will be delivered based on my previous project (Modular Auto Rigger). The new version of this autoRigger will support quadruped creature (without the face). I will also do the optimization of the previous version.
  
-## 16-Week schedule (8/19/19-12/14/19):
+## 16-Week schedule (1/10/20-5/1/20):
  
-* **Complete** week1    -proposal
-* **Complete** week2    -document preparation
-* **Complete** week3    -finger segment
-* **Complete** week4    -hand template (milestone 1)
-* **Complete** week5    -limb segment
-* **Complete** week6    -foot segment
-* **Complete** week7    -leg+arm template (milestone 2)
-* **Complete** week8    -spine segment
-* week9    -head segment
-* **Complete** week10   -biped template
-* **Complete** week11   -system integration (milestone 3)
-* **Complete** week12   -UI design
-* **Complete** week13   -debug and improve
-* week14   -thanksgiving break
-* week15   -animation test
-* week16   -final presentation and delivery (milestone 4)
+* week1    proposal
+* week2    quadruped friendly rigging tutorial part 1
+* week3    quadruped friendly rigging tutorial part 2
+* week4    quadruped friendly rigging tutorial part 3
+* week5    quadruped manual rigging practice
+* week6    quadruped manual demo (milestone 1)
+* week7    tail component
+* week8    front limb segment
+* week9    back limb segment (milestone 2)
+* week10  spring break
+* week11  spine segment
+* week12  neck segment
+* week13  UI design and integration
+* week14  debugging and testing (milestone 3)
+* week15  animation test
+* week16  project complete
+
 
 ## System Overview:
 
@@ -38,6 +39,9 @@ A modulated version of Auto-rigger will be delivered based on my previous versio
 * leg template (1* foot + 1* limb)
 * biped template (2* arm + 2* leg + 1* spine + 1* head)
 
+## UI:
+
+![](https://github.com/sheldonlei/autoRigger-Human/blob/master/img/ui.PNG)
 
 ## Reference:
 
@@ -47,11 +51,12 @@ https://sites.google.com/site/mayariggingwiki/rigging-notes/modular-rigging
 
 https://sites.google.com/site/mayariggingwiki/rigging-notes/modular-rigging/modular-procedural-rigging
 
-Userful modular rigging system:
+Useful modular rigging system:
 
 https://github.com/nilouco/dpAutoRigSystem/tree/master/dpAutoRigSystem
 
-## UI:
+Rigging tutorial:
 
-![](https://github.com/sheldonlei/autoRigger-Human/blob/master/img/ui.PNG)
+https://www.riggingdojo.com/quadruped-friendly-rigging/
+
 
