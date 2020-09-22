@@ -1,14 +1,9 @@
-### The general workflow:
-1. naming your character
-2. create locators
-3. position and rotate locators (mirror locators left to right)
+### Workflow:
+1. build guide (locators)
+2. position and rotate locators 
+3. mirror locators left to right
 4. build the rig
-5. bind the skin
-
-### Note:
-1. Using the biped button in the template tab is suggested.
-2. The joint number in the biped template is fixed.
-3. The current biped does not support face auto rigging.
+5. bind the skin (by yourself)
 
 ### Procedure:
 
